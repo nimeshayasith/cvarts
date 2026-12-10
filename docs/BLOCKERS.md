@@ -1,0 +1,7 @@
+# Open items · 10 December 2026
+
+Local branch setup is complete. Both remote creation attempts returned HTTP 403. Git connected as nimeshayasith and GitHub reported permission denied. The connected integration has pull permission and lacks push permission on the public cvarts-dev/cvarts repository. Grant repository write access to an authorized identity, or create dev and nimesha through an owner account. Both remote branches should initially point to aa3fad28cb84d932e166c03924ac51686860a13d. Publishing the implementation is a separate release decision.
+
+Production validation currently rejects all six unapproved samples, the preview package, missing verified business channels, brand/legal approval and the canonical origin. Supply final licensed logo and template variants, actual fixed LKR prices, package scope, eligible designs, revisions, delivery formats, turnaround and fee treatment. Verify business email, WhatsApp Business, Messenger and any social accounts. Review privacy, service terms and retention policy.
+
+Before release, confirm GitHub plan, exact branch/environment protections, one deployment authority per environment, Cloudflare access for search crawlers, training crawler preference, staging sign-off, custom origin and alias behavior. Production activation and search verification require owner authorization.
